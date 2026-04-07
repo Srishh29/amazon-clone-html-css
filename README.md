@@ -14,4 +14,4 @@
 - UI replication skills
 
 ## Demo
-(Add GitHub Pages link)
+https://amazon-clone-html-css-snowy.vercel.app/
